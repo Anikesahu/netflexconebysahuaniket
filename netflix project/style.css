@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Oswald:wght@200..700&display=swap');
+main {
+    background-image: url("/assert/bg.jpg");
+    background-size: max(1000px, 100vw);
+    background-position: center center;
+    height: 100vh;
+    margin: 0%;
+    position: relative;
+    background-repeat: no-repeat;
+}
+
+body {
+    background: #000;
+}
+
+main .box {
+    height: 100vh;
+    width: 100%;
+    border: solid black;
+    background-color: black;
+    background-size: max(1000px, 100vw);
+    background-position: center center;
+    opacity: 0.7;
+    margin: 0%;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    max-width: 85vw;
+    height: 62px;
+    width: 100%;
+}
+
+nav img {
+    width: 114px;
+    z-index: 10;
+    position: relative;
+}
+
+nav button {
+    z-index: 10;
+    position: relative;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: calc(100%-62px);
+    color: white;
+    font-family: "Libertinus Serif", serif;
+    gap: 23px;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.firstchild {
+    font-weight: bolder;
+    font-family: "Libertinus Serif", serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+.secondchild {
+    text-align: center;
+}
+
+.thirdchild {
+    text-align: center;
+}
+
+.seperate {
+    width: 100%;
+    height: 5px;
+    background-color: rgb(39, 35, 35);
+}
+
+.language {
+    padding: 3px 8px;
+    font-family: bolder;
+    background-color: transparent;
+    color: aliceblue;
+    border: solid white;
+    border-radius: 5px;
+    padding: 0.5rem 1.5rem;
+    border-width: 0.5px;
+}
+
+.sign {
+    padding: 3px 9px;
+    font-family: bolder;
+    background-color: rgb(229, 9, 20);
+    color: aliceblue;
+    border-width: 0.2px;
+    border-radius: 4px;
+    padding: 0.5rem 1.5rem;
+}
+
+.start {
+    padding: 3px 20px;
+    width: 30px;
+    font-family: bolder;
+    background-color: rgb(229, 9, 20);
+    color: aliceblue;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.25rem;
+    min-height: 3.5rem;
+    font-size: 1.125rem;
+    font-weight: 500;
+    font-family: unset;
+    width: auto;
+    vertical-align: text-top;
+    border-radius: 8px;
+    margin-left: 1px;
+}
+
+input {
+    caret-color: rgb(255, 255, 255);
+    width: 100%;
+    font-family: unset;
+    border-radius: 8px;
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 1.5rem 1rem 0.5rem;
+    color: inherit;
+    filter: opacity(100%);
+    min-height: 16px;
+    min-width: 16px;
+    padding-block: 1px;
+    padding-inline: 2px;
+    appearance: none;
+    background: black;
+    opacity: 0.5;
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+    border: 0 solid transparent;
+    color: inherit;
+    font: inherit;
+    border: solid white;
+    max-width: 61.5rem;
+    cursor: pointer;
+    padding-left: 30px;
+    font-weight: bolder;
+    font-style: oblique;
+}
+
+.inpt {
+    display: flex;
+}
+
+
+/* nav img {
+    width: 114px;
+    z-index: 10;
+    position: relative;
+} */
+
+
+/* .sign {
+    padding: 3px 8px;
+    font-family: bolder;
+    background-color:  rgb(229, 9, 20);
+    color: aliceblue;
+    border-width: 0.2px;
+    border-radius: 4px;
+    
+     
+    
+    padding: 0.5rem 1.5rem;
+} */
+
+@media (max-width:462px) {
+    nav img {
+        width: 70px;
+        align-items: flex-start;
+    }
+    .btn {
+        align-items: end;
+        justify-content: end;
+    }
+    main {
+        height: 100vh;
+        background-repeat: repeat;
+    }
+    main .box {
+        height: 100%;
+    }
+    .firstchild {
+        font-weight: bolder;
+        font-family: "Libertinus Serif", serif;
+        font-size: 30px;
+        text-align: center;
+    }
+    .inpt {
+        flex-direction: column;
+    }
+    input {
+        padding: 15px;
+        text-align: center;
+        border-width: 0.5px;
+        align-items: center;
+        margin-right: 10%;
+        justify-content: center;
+    }
+    .start {
+        margin-top: 9px;
+        margin-left: 5em;
+    }
+    .strt {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        margin-left: 1vh;
+    }
+}
